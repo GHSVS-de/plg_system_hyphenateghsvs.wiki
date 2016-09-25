@@ -1,3 +1,6 @@
+### Version 2016.09.26:
+- Shorten plugin name in language files for JED
+
 ### Version 2016.08.20:
 - Add correct doc comments @license for JED in php files
 
