@@ -1,3 +1,8 @@
+### Version 2017.01.25:
+- Fixed issue: JoomGallery sometimes didn't show detail images in Joomla 3.6.5. 
+- - Reason: Stupid use of JFactory-methods in plugin constructor.
+- - Thx to Dietmar Feuerer for reporting the issue and testing the bug fix..
+
 ### Version 2016.09.26:
 - Shorten plugin name in language files for JED
 - Remove addfieldpath in manifest file
