@@ -1,3 +1,10 @@
+### Version 2017.11.29:
+#### Required Joomla version: 3.7.0 or higher !!
+- Script inclusion J!3.7+ ready (JHtml methods).
+- Update to Hyphenator v5.3.0 (https://github.com/mnater/Hyphenator/releases/tag/5.3.0)
+- New language patterns: Georgian, Irish, Church Slavonic.
+- Fixed/updated Patterns: French, German.
+
 ### Version 2017.01.25:
 - Important update!
 - Fixed issue: JoomGallery sometimes didn't show detail images in Joomla 3.6.5. 
