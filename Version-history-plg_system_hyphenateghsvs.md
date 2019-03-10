@@ -1,3 +1,11 @@
+### Version 2019.03.10:
+#### Required Joomla version: 3.9.x
+#### Required PHP version: 7.x
+- Experts: Change tags `<minimumPhp>7.0.0</minimumPhp>`, `<minimumJoomla>3.9.0</minimumJoomla>`, `<maximumJoomla>3.9.99999</maximumJoomla>` in hyphenateghsvs.xml if you want to try other Joomla and PHP versions. I'm too lazy to test outdated stuff.
+- Integration of _Hyphenopoly 2.8.0_ (https://github.com/mnater/Hyphenopoly/)
+- Detailled option descriptions inside plugin (en and de)
+- Rework of whole code. But still backwards-compatible for updating users that use old "Hyphenator" and don't want to change the mode to "Hyphenopoly".
+
 ### Version 2017.11.29:
 #### Required Joomla version: 3.7.0 or higher !!
 - Script inclusion J!3.7+ ready (JHtml methods).
