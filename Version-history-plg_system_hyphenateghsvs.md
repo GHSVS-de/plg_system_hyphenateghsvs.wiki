@@ -1,3 +1,9 @@
+### Version 2019.03.30:
+#### Required Joomla version: 3.9.x
+#### Required PHP version: 7.x
+- Integration of _Hyphenopoly 3.0.0_ with several fixes and improvements (https://github.com/mnater/Hyphenopoly/releases/tag/v3.0.0).
+- New language pattern Pali pi.hpb
+
 ### Version 2019.03.10:
 #### Required Joomla version: 3.9.x
 #### Required PHP version: 7.x
