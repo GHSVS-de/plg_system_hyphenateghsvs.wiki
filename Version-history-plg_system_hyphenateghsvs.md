@@ -1,3 +1,9 @@
+### Version 2019.04.18:
+#### Required Joomla version: 3.9.x
+#### Required PHP version: 7.x
+- Integration of _Hyphenopoly 3.0.1_ (https://github.com/mnater/Hyphenopoly/releases/tag/v3.0.1).
+Hyphenopoly-Changelog: https://github.com/GHSVS-de/plg_system_hyphenateghsvs/blob/2019.04.18/media/js/hyphenopoly/CHANGELOG.md
+
 ### Version 2019.03.30:
 #### Required Joomla version: 3.9.x
 #### Required PHP version: 7.x
