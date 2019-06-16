@@ -1,4 +1,4 @@
-### Changelogs for versions since plg_system_hyphenateghsvs-2019.03.10:
+## Changelogs of versions since plg_system_hyphenateghsvs-2019.03.10:
 See https://updates.ghsvs.de/changelog.php?file=hyphenateghsvs
 
 ## Changelogs of older versions:
